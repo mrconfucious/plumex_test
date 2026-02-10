@@ -1,0 +1,61 @@
+---
+import Layout from '../layouts/Layout.astro';
+import RevealText from '../components/RevealText.astro';
+---
+
+<Layout title="Plumex">
+  <main class="snap-container bg-[#07070A] text-white">
+    <!-- HERO (approx until Figma access is available via Relay) -->
+    <section id="hero" class="snap-section flex items-center justify-center px-6">
+      <div class="max-w-5xl w-full text-center">
+        <div class="text-xs tracking-[0.25em] text-white/60 mb-6">PLUMEX WALLET</div>
+
+        <h1 class="mx-auto max-w-4xl uppercase font-semibold leading-[1.0] tracking-[-0.02em] text-[56px] md:text-[102px]" style="font-family: 'Space Grotesk', ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;">
+          <RevealText as="span" text="Your card. Your cash. Your crypto." staggerMs={24} />
+        </h1>
+
+        <p class="mx-auto mt-6 max-w-2xl text-white/70 text-base md:text-lg">
+          <RevealText as="span" text="Scroll-snap + reveal animation enabled. Next step: pixel-perfect layout from Figma once we can access it via Relay." staggerMs={10} />
+        </p>
+
+        <div class="mt-10 flex items-center justify-center gap-3 flex-wrap">
+          <a href="#screen-2" class="rounded-full bg-white text-black px-6 py-3 text-sm font-medium">Next</a>
+          <a href="#hero" class="rounded-full border border-white/20 px-6 py-3 text-sm font-medium">Top</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="screen-2" class="snap-section flex items-center justify-center px-6">
+      <div class="max-w-4xl w-full">
+        <h2 class="text-3xl md:text-5xl font-semibold tracking-tight">
+          <RevealText text="Screen 2 (placeholder)" />
+        </h2>
+        <p class="mt-4 text-white/70">
+          <RevealText text="We will replace this with the next Figma section." staggerMs={14} />
+        </p>
+      </div>
+    </section>
+
+    <section id="screen-3" class="snap-section flex items-center justify-center px-6">
+      <div class="max-w-4xl w-full">
+        <h2 class="text-3xl md:text-5xl font-semibold tracking-tight">
+          <RevealText text="Screen 3 (placeholder)" />
+        </h2>
+        <p class="mt-4 text-white/70">
+          <RevealText text="We will replace this with the next Figma section." staggerMs={14} />
+        </p>
+      </div>
+    </section>
+
+    <section id="screen-4" class="snap-section flex items-center justify-center px-6">
+      <div class="max-w-4xl w-full">
+        <h2 class="text-3xl md:text-5xl font-semibold tracking-tight">
+          <RevealText text="Screen 4 (placeholder)" />
+        </h2>
+        <p class="mt-4 text-white/70">
+          <RevealText text="We will replace this with the next Figma section." staggerMs={14} />
+        </p>
+      </div>
+    </section>
+  </main>
+</Layout>

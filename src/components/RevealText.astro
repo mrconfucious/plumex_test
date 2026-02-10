@@ -1,0 +1,26 @@
+---
+export interface Props {
+  text: string;
+  as?: keyof HTMLElementTagNameMap;
+  class?: string;
+  staggerMs?: number;
+}
+
+const { text, as = 'div', class: className = '', staggerMs = 28 } = Astro.props;
+const Tag = as;
+
+const words = text.split(/(\s+)/).filter((w) => w.length > 0);
+let wordIndex = 0;
+---
+
+<Tag class={`reveal ${className}`} data-stagger={staggerMs}>
+  {words.map((w) => {
+    if (/^\s+$/.test(w)) return w;
+    const i = wordIndex++;
+    return (
+      <span class="reveal-word" style={`--d:${i}`}>
+        {w}
+      </span>
+    );
+  })}
+</Tag>
